@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111412"/>
+  <path d="M74 77h1052M74 553h1052" stroke="#343b36"/>
+  <rect x="74" y="91" width="43" height="43" fill="none" stroke="#343b36"/>
+  <text x="95" y="119" fill="#86c7b4" font-family="Arial,sans-serif" font-size="15" font-weight="700">DM</text>
+  <text x="139" y="119" fill="#a4aaa4" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">DEIVID MOURA · PORTFÓLIO</text>
+  <text x="74" y="290" fill="#f1f0e9" font-family="Arial,sans-serif" font-size="84" font-weight="600" letter-spacing="-4">Vibe Coder &amp;</text>
+  <text x="74" y="382" fill="#86c7b4" font-family="Arial,sans-serif" font-size="84" font-weight="600" letter-spacing="-4">Desenvolvedor Web</text>
+  <text x="78" y="451" fill="#a4aaa4" font-family="Arial,sans-serif" font-size="24">Projetos · Cursos · Contato</text>
+  <text x="74" y="594" fill="#7c837d" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">DEIVID MOURA</text>
+</svg>
